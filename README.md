@@ -74,3 +74,6 @@ the nearest latent training patches, before running this script
 
 Instructions for combining several ProtoPNet models (Jupyter Notebook required):
 1. Run the Jupyter Notebook combine_models.ipynb
+
+## Acknowledgements 
+This research was partially funded by the National Science Centre, Poland, grants no. 2021/41/B/ST6/01370 (work by Mikołaj Sacha and Jacek Tabor), 2022/45/N/ST6/04147 (work by Dawid Rymarczyk), 2020/39/D/ST6/01332 (work by Łukasz Struski), and 2022/47/B/ST6/03397 (work by Bartosz Zieli ́nski). The research of Bartosz Jura was carried out within the research project “Bio-inspired artificial neural network” (grant no. POIR.04.04.00-00-14DE/18-00) within the Team-Net program of the Foundation for Polish Science co-financed by the European Union under the European Regional Development Fund. Moreover, Dawid Rymarczyk received an incentive scholarship from the funds of the program Excellence Initiative – Research University at the Jagiellonian University in Krak ́ow. Finally, some experiments were performed on servers purchased with funds from a Priority Research Area (Artificial Intelligence Computing Center Core Facility) grant under the Strategic Programme Excellence Initiative at Jagiellonian University.
